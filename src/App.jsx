@@ -8,7 +8,7 @@ const projects = [
     year: '2025',
     role: '',
     color: 'violet',
-    thumbnail: '/thumbnail/thumb-brawler.png',
+    thumbnail: `${import.meta.env.BASE_URL}thumbnail/thumb-brawler.png`,
     link: 'https://u3d.as/3q9C',
   },
   {
@@ -89,7 +89,7 @@ function App() {
           <div className="orbit orbit-two" />
           <img
             className="gamepad"
-            src="/gamepad.svg"
+            src={`${import.meta.env.BASE_URL}gamepad.svg`}
             alt="Detailed red SAIN game controller"
           />
           <div className="coordinate coordinate-top">X 44.128<br />Y 09.442</div>
